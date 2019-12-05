@@ -1,1 +1,0 @@
-[ITER à la KickStarter](https://martinjohnh.github.io/doc-iter/)
