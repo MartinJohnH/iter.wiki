@@ -1,1 +1,0 @@
-Here is the link to [Ahipsagh on Github for CART415](https://github.com/Ahipsagh/CART415) where you will find the Design Journal/Reflections for CART415 Game Studio I by Jonathan Lessard for Ariana Hipsagh 22689812 in word format (AHipsaghReflections.docx)--> https://github.com/Ahipsagh/CART415
