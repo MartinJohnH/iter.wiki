@@ -6,3 +6,6 @@
 
 ### Martin-John Hearty 40061402
 https://docs.google.com/document/d/1SqMr-Qtrdgj_4jHgW6egLBQLcITM0TKGjCCQGjroHNg/edit?usp=sharing
+
+### Ebrahim Badawi 40026358
+https://hybrid.concordia.ca/e_badaw/cart415/EbrahimBadawi_40026358_Iter_Design_Journal.docx
